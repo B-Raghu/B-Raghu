@@ -104,6 +104,14 @@ Passionate about technology, problem-solving and building meaningful software. A
 </p>
 
 
+</p>
+
+<!-- Pac-Man Contribution Graph -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/B-Raghu/B-Raghu/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph animation"/>
+</p>
+
+
 <p align="center">
   <i>"Learn. Build. Evolve."</i>
 </p>
