@@ -1,5 +1,4 @@
 
-
 <!-- Animated Gradient Header -->
 <p align="center">
   <img
@@ -17,24 +16,29 @@
   🚀 Exploring Java Full-Stack Development | 🤖 Interested in AI & Generative AI
 </p>
 
-
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Java%20Full%20Stack-58A6FF?style=flat-square"/>
   <img src="https://img.shields.io/badge/Interest-Artificial%20Intelligence-BC8CFF?style=flat-square"/>
   <img src="https://img.shields.io/badge/Learning-DSA-3FB950?style=flat-square"/>
 </p>
 
-
 ---
 
 ## 👨‍💻 About Me
 
-Passionate about technology, problem-solving and building meaningful software. Always curious to explore new ideas and emerging technologies.
+I'm a B.Tech Computer Science student passionate about software development and problem-solving.
 
-## 🚀 What I'm Exploring
+Currently building my foundation in Java, Data Structures & Algorithms, and Full-Stack Development.
 
-- ☕ Java & Spring Boot
+Interested in creating practical applications, exploring new technologies, and continuously improving my engineering skills.
+
+---
+
+## 📚 Currently Learning
+
+- ☕ Core Java and Object-Oriented Programming
 - 🧠 Data Structures & Algorithms
+- 🚀 Exploring Java Full-Stack Development
 - 🤖 Artificial Intelligence & Generative AI
 
 ---
@@ -42,6 +46,7 @@ Passionate about technology, problem-solving and building meaningful software. A
 ## 🛠️ Skills & Technologies
 
 ### 💻 Programming Languages
+
 <p>
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -49,6 +54,7 @@ Passionate about technology, problem-solving and building meaningful software. A
 </p>
 
 ### 🌐 Web Development
+
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
@@ -56,22 +62,13 @@ Passionate about technology, problem-solving and building meaningful software. A
 </p>
 
 ### 🔧 Tools & Platforms
+
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
 </p>
-
-### 📚 Currently Learning
-- ☕ Core Java
-- 🧠 Data Structures & Algorithms
-- 🚀 Exploring Java Full-Stack Development
-- 🤖 Artificial Intelligence & Generative AI
-
-
----
-
 
 ---
 
@@ -90,7 +87,7 @@ Passionate about technology, problem-solving and building meaningful software. A
   />
 </p>
 
-
+---
 
 ## 🌐 Connect With Me
 
@@ -103,20 +100,23 @@ Passionate about technology, problem-solving and building meaningful software. A
   </a>
 </p>
 
-
-</p>
-
 <!-- Pac-Man Contribution Graph -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/B-Raghu/B-Raghu/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph animation"/>
+  <img
+    src="https://raw.githubusercontent.com/B-Raghu/B-Raghu/output/pacman-contribution-graph.svg"
+    width="100%"
+    alt="Pac-Man contribution graph animation"
+  />
 </p>
-
 
 <p align="center">
   <i>"Learn. Build. Evolve."</i>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0077B6,100:7B2FF7&height=100&section=footer" width="100%" alt="Footer"/>
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0077B6,100:7B2FF7&height=100&section=footer"
+    width="100%"
+    alt="Footer"
+  />
 </p>
-
